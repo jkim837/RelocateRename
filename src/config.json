@@ -1,0 +1,40 @@
+{
+    "watch_folder": "C:/Users/your-name/Desktop/SORT",
+    "unmatched_folder": "C:/Users/your-name/Desktop/unmatched",
+    "counters": {
+    "C:/Users/your-name/Documents/Invoices": 3,
+    "C:/Users/your-name/Pictures/Screenshots": 12
+    },
+    "rules": [
+        {
+            "extension": ".pdf",
+            "destination": "C:/Users/your-name/Documents/PDFs",
+            "certain": true,
+            "number": false
+        },
+        {
+            "starts_with": "invoice_",
+            "destination": "C:/Users/your-name/Documents/Invoices",
+            "certain": true,
+            "number": true
+        },
+        {
+            "contains": "screenshot",
+            "destination": "C:/Users/your-name/Pictures/Screenshots",
+            "certain": false,
+            "number": true
+        },
+        {
+            "regex_start": "\\[.*\\]",
+            "destination": "C:/Users/your-name/Desktop/Bracketed",
+            "certain": false,
+            "number": false
+        },
+        {
+            "keyword": "tmp_",
+            "destination": "C:/Users/your-name/Desktop/Temp",
+            "certain": false,
+            "number": false
+        }
+    ]
+}
